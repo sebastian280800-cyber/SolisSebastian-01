@@ -1,10 +1,16 @@
-# Biomedical Research & Data Science Portfolio
+# Scientific Computing & Research Portfolio
 
-I am a biomedical researcher interested in **clinical data science, reproducible research, neuroimaging-oriented workflows, and machine learning for translational research**.
+My research interests include **scientific computing, quantitative modeling, reproducible analysis, neuroimaging, and applied machine learning**.
 
 This profile highlights compact technical projects designed to make analytical methods transparent, reproducible, and easy to audit. The featured portfolio projects use **synthetic data only** and are presented as technical demonstrations rather than clinical validation studies.
 
 ## Featured projects
+
+### [Numerical PDE Benchmarks](./scientific-computing)
+AI-assisted educational examples of finite-difference heat diffusion and linear finite-element Poisson modeling, with analytic solutions, sparse solvers, grid convergence, and unit tests.
+
+**Methods:** Python · NumPy · SciPy · numerical analysis · finite differences · finite elements · verification
+
 
 ### 🧠 [MRI Feature Pipeline](https://github.com/sebastian280800-cyber/mri-feature-pipeline)
 A reproducible Python demonstration for synthetic 3D brain-MRI generation, preprocessing, quality control, and quantitative region-level feature extraction.
