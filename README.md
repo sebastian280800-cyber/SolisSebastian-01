@@ -6,6 +6,13 @@ This profile highlights compact technical projects designed to make analytical m
 
 ## Featured projects
 
+### [Diffusion MRI: Tensor Reconstruction and Structural Connectivity](./diffusion-mri)
+End-to-end synthetic diffusion phantom in NIfTI format, DIPY tensor fitting, FA/MD maps, deterministic principal-direction tracking, TCK export, endpoint connectivity, graph metrics, fixed-support weight randomization and QC figures. AI-assisted educational implementation; external-data interface is not clinically validated.
+
+**Methods:** NiBabel · DIPY · diffusion tensor imaging · tractography · network science
+
+[Interactive notebook](./diffusion-mri/walkthrough.ipynb) · [Pipeline](./diffusion-mri/pipeline.py)
+
 ### [Structural Connectomics: Spatial Graphs and Lesion Overlap](./connectomics)
 Seven executable synthetic-data demonstrations covering geometry-conditioned graph distances, lesion–streamline intersection, alternate network reconstruction comparison, resection perturbation, longitudinal lesion evolution, spatial dose escape and physical-grid QC. AI-assisted educational code, not the original unpublished research pipelines.
 
