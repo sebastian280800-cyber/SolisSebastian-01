@@ -12,6 +12,13 @@ This profile highlights compact technical projects designed to make analytical m
 
 ## Featured projects
 
+### [Graph Machine Learning: Synthetic Connectomes](./graph-machine-learning)
+Two-layer NumPy graph convolutional network with explicit backpropagation, subject-disjoint splits, conventional logistic baselines, node embeddings, graph classification and held-out edge prediction with masked-graph message passing. AI-assisted educational benchmark, not clinical prediction.
+
+**Methods:** GCN · graph pooling · message passing · group-aware evaluation · scikit-learn
+
+[Interactive notebook](./graph-machine-learning/walkthrough.ipynb) · [Implementation](./graph-machine-learning/graph_ml.py)
+
 ### [Advanced Diffusion MRI: Crossing Fibers & Probabilistic Tracking](./advanced-diffusion)
 Known-response constrained spherical deconvolution in DIPY, a synthetic orthogonal crossing-fiber phantom, comparison with DTI, custom seeded FOD-amplitude sampling, tractogram export and endpoint-connectivity QC. AI-assisted educational implementation, not clinical tractography or iFOD2.
 
