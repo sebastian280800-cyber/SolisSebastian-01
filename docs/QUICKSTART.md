@@ -20,8 +20,8 @@ Install Git and Python 3.10 or 3.12. Confirm `git --version` and `python3 --vers
 
 ```bash
 cd ~/Desktop
-git clone https://github.com/sebastian280800-cyber/sebastian280800-cyber.git
-cd sebastian280800-cyber
+git clone https://github.com/sebastian280800-cyber/SolisSebastian-01.git
+cd SolisSebastian-01
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
@@ -65,7 +65,7 @@ Use Run All, then modify one parameter at a time. The connectomics and meta-anal
 
 ## Inspect automated results
 
-Open [Actions](https://github.com/sebastian280800-cyber/sebastian280800-cyber/actions), choose a successful Portfolio software checks run, and download the available portfolio-outputs artifacts. These contain generated synthetic outputs and executed notebooks. Artifacts are subject to GitHub's retention period. A queued run is not a passing run.
+Open [Actions](https://github.com/sebastian280800-cyber/SolisSebastian-01/actions), choose a successful Portfolio software checks run, and download the available portfolio-outputs artifacts. These contain generated synthetic outputs and executed notebooks. Artifacts are subject to GitHub's retention period. A queued run is not a passing run.
 
 ## Basic Git routine
 
