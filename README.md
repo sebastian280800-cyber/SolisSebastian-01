@@ -2,17 +2,23 @@
 
 My research interests include **scientific computing, quantitative modeling, reproducible analysis, neuroimaging, and applied machine learning**.
 
-This profile highlights compact technical projects designed to make analytical methods transparent, reproducible, and easy to audit. The featured portfolio projects use synthetic data, except for the explicitly identified public-data benchmark, and are presented as technical demonstrations rather than clinical validation studies.
+This repository highlights compact technical projects designed to make analytical methods transparent, reproducible, and easy to audit. The featured portfolio projects use synthetic data, except for the explicitly identified public-data benchmark, and are presented as technical demonstrations rather than clinical validation studies.
+
+## Research background and portfolio chronology
+
+Research activity in 2026 included diffuse glioma biomarker evidence synthesis (April–May and August–September), connectomics-related evidence synthesis (August–September), and longitudinal glioblastoma imaging and structural-network analysis (October). The public software demonstrations were consolidated in December 2026 as separate, AI-assisted educational implementations.
+
+[Research activity timeline](./docs/RESEARCH_TIMELINE.md) · [Software commit history](https://github.com/sebastian280800-cyber/SolisSebastian-01/commits/main/)
 
 ## Start here
 
-**Verification:** [77 core unit tests passed on Python 3.10 and 3.12](https://github.com/sebastian280800-cyber/sebastian280800-cyber/actions/runs/49728447870); [version-verified public MRI benchmark passed](https://github.com/sebastian280800-cyber/sebastian280800-cyber/actions/runs/49728432437). [Scope and project index](./docs/VERIFICATION.md).
+**Verification:** [77 core unit tests passed on Python 3.10 and 3.12](https://github.com/sebastian280800-cyber/SolisSebastian-01/actions/runs/49728447870); [version-verified public MRI benchmark passed](https://github.com/sebastian280800-cyber/SolisSebastian-01/actions/runs/49728432437). [Scope and project index](./docs/VERIFICATION.md).
 
 For a single local entry point, install `python -m pip install -r requirements.txt` and run `python run_portfolio.py --tests-only` or select an individual project using `--project`. Public data download requires explicit `--public`.
 
 [Quick start and reproduction guide](./docs/QUICKSTART.md) · [Technical interview walkthrough](./docs/INTERVIEW_PREP.md) · [Research-code release checklist](./docs/RESEARCH_RELEASE_CHECKLIST.md) · [Original-code intake](./docs/ORIGINAL_CODE_INTAKE.md)
 
-[Automated software checks and synthetic output artifacts](https://github.com/sebastian280800-cyber/sebastian280800-cyber/actions)
+[Automated software checks and synthetic output artifacts](https://github.com/sebastian280800-cyber/SolisSebastian-01/actions)
 
 ## Featured projects
 
@@ -21,7 +27,7 @@ Version-checked OpenNeuro ds000114 anatomical MRI quality-control and resampling
 
 **Methods:** NIfTI · CC0 data provenance · git-annex integrity · canonical orientation · resampling QC
 
-[Public MRI benchmark workflow](https://github.com/sebastian280800-cyber/sebastian280800-cyber/actions/workflows/public-mri-benchmark.yml)
+[Public MRI benchmark workflow](https://github.com/sebastian280800-cyber/SolisSebastian-01/actions/workflows/public-mri-benchmark.yml)
 
 ### [Connectome-Based Predictive Modeling: Survival Analysis](./connectome-prediction)
 Synthetic multimodal survival benchmark with ridge Cox regression, nested cross-validation, training-only preprocessing, censor-aware Brier scoring, calibration and paired comparisons of incremental predictive performance. AI-assisted educational implementation, not a clinically validated model.
