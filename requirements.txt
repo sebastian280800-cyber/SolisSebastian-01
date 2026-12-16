@@ -1,0 +1,13 @@
+-r connectomics/requirements.txt
+-r meta-analysis/requirements.txt
+-r diffusion-mri/requirements.txt
+-r longitudinal-network/requirements.txt
+-r network-neuroscience/requirements.txt
+-r advanced-diffusion/requirements.txt
+-r graph-machine-learning/requirements.txt
+-r connectome-prediction/requirements.txt
+-r public-benchmark/requirements.txt
+-r scientific-computing/requirements.txt
+notebook
+nbconvert
+ipykernel
