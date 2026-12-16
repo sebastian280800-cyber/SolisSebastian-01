@@ -1,0 +1,31 @@
+name: Public MRI benchmark
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/public-mri-benchmark.yml'
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: python -m pip install -r public-benchmark/requirements.txt
+      - name: Validate synthetic fixture and checksum logic
+        working-directory: public-benchmark
+        run: python -m unittest discover -v
+      - name: Retrieve version-verified public data and run benchmark
+        working-directory: public-benchmark
+        run: python benchmark.py --public --output outputs/public_benchmark.json
+      - name: Upload summary only
+        uses: actions/upload-artifact@v4
+        with:
+          name: public-mri-qc-summary
+          path: public-benchmark/outputs/public_benchmark.json
+          if-no-files-found: error
