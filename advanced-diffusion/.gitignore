@@ -1,0 +1,6 @@
+outputs/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.nii.gz
+*.tck
