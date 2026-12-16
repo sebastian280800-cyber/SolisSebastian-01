@@ -25,7 +25,7 @@ cd sebastian280800-cyber
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
-python -m pip install -r connectomics/requirements.txt -r meta-analysis/requirements.txt -r diffusion-mri/requirements.txt -r longitudinal-network/requirements.txt notebook nbconvert ipykernel
+python -m pip install -r connectomics/requirements.txt -r meta-analysis/requirements.txt -r diffusion-mri/requirements.txt -r longitudinal-network/requirements.txt -r network-neuroscience/requirements.txt notebook nbconvert ipykernel
 ```
 
 ## Reproduce the synthetic examples
@@ -37,6 +37,7 @@ From the root (each command uses a subshell, leaving your current directory unch
 (cd meta-analysis && python -m unittest discover -v && python meta.py && python visualize.py)
 (cd diffusion-mri && python -m unittest discover -v && python pipeline.py && python topology.py && python visualize.py)
 (cd longitudinal-network && python -m unittest discover -v && python pipeline.py)
+(cd network-neuroscience && python -m unittest discover -v && python models.py && python visualize.py)
 ```
 
 Outputs are written in each project's outputs/ folder. The tests are software checks, not clinical validation. Do not add clinical files or identifiers to Git.
