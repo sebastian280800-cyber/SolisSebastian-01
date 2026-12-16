@@ -6,6 +6,11 @@ This profile highlights compact technical projects designed to make analytical m
 
 ## Featured projects
 
+### [Longitudinal Imaging-to-Network Analysis](./longitudinal-network)
+Integrated synthetic workflow from longitudinal masks through regional occupancy fingerprints, weighted shortest paths and geometry-matched network cost contrasts. Includes distance-threshold sensitivity, explicit matching coverage and known-answer tests. Independently written with AI assistance; not the original unpublished research implementation.
+
+**Methods:** NumPy · SciPy · spatial imaging · weighted graphs · geometry matching · reproducibility
+
 ### [Diffusion MRI: Tensor Reconstruction and Structural Connectivity](./diffusion-mri)
 End-to-end synthetic diffusion phantom in NIfTI format, DIPY tensor fitting, FA/MD maps, deterministic principal-direction tracking, TCK export, endpoint connectivity, graph metrics, fixed-support weight randomization and QC figures. AI-assisted educational implementation; external-data interface is not clinically validated.
 
