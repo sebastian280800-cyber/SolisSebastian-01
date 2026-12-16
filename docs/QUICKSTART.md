@@ -25,7 +25,7 @@ cd sebastian280800-cyber
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
-python -m pip install -r connectomics/requirements.txt -r meta-analysis/requirements.txt -r diffusion-mri/requirements.txt -r longitudinal-network/requirements.txt -r network-neuroscience/requirements.txt -r advanced-diffusion/requirements.txt -r graph-machine-learning/requirements.txt -r connectome-prediction/requirements.txt notebook nbconvert ipykernel
+python -m pip install -r connectomics/requirements.txt -r meta-analysis/requirements.txt -r diffusion-mri/requirements.txt -r longitudinal-network/requirements.txt -r network-neuroscience/requirements.txt -r advanced-diffusion/requirements.txt -r graph-machine-learning/requirements.txt -r connectome-prediction/requirements.txt -r public-benchmark/requirements.txt notebook nbconvert ipykernel
 ```
 
 ## Reproduce the synthetic examples
@@ -41,9 +41,14 @@ From the root (each command uses a subshell, leaving your current directory unch
 (cd advanced-diffusion && python -m unittest discover -v && python crossing.py && python visualize.py)
 (cd graph-machine-learning && python -m unittest discover -v && python graph_ml.py && python visualize.py)
 (cd connectome-prediction && python -m unittest discover -v && python survival.py && python visualize.py)
+(cd public-benchmark && python -m unittest discover -v && python benchmark.py)
 ```
 
 Outputs are written in each project's outputs/ folder. The tests are software checks, not clinical validation. Do not add clinical files or identifiers to Git.
+
+## Public-data benchmark (optional)
+
+From the root, run `(cd public-benchmark && python benchmark.py --public --output outputs/public_benchmark.json)` to download the version-checked CC0 OpenNeuro T1w pair. Git and internet access are required. Raw files remain in the ignored cache directory. If retrieval fails, do not substitute synthetic results or claim real-data validation.
 
 ## Explore notebooks
 
