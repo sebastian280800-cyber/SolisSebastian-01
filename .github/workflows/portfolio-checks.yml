@@ -12,6 +12,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
         python: ['3.10', '3.12']
     steps:
@@ -20,7 +21,7 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - name: Install dependencies
-        run: python -m pip install -r connectomics/requirements.txt -r meta-analysis/requirements.txt
+        run: python -m pip install -r connectomics/requirements.txt -r meta-analysis/requirements.txt nbconvert ipykernel
       - name: Connectomics tests and demonstrations
         working-directory: connectomics
         run: |
@@ -28,8 +29,21 @@ jobs:
           python demo.py
           python networks.py
           python spatial.py
+          python visualize.py
+          jupyter nbconvert --to notebook --execute walkthrough.ipynb --output walkthrough.executed.ipynb
       - name: Meta-analysis tests and demonstration
         working-directory: meta-analysis
         run: |
           python -m unittest discover -v
           python meta.py
+          python visualize.py
+          jupyter nbconvert --to notebook --execute walkthrough.ipynb --output walkthrough.executed.ipynb
+      - name: Upload reproducible outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-outputs-py${{ matrix.python }}
+          path: |
+            connectomics/outputs/
+            meta-analysis/outputs/
+            connectomics/walkthrough.executed.ipynb
+            meta-analysis/walkthrough.executed.ipynb
