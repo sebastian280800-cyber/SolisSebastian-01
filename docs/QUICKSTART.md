@@ -25,8 +25,12 @@ cd sebastian280800-cyber
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
-python -m pip install -r connectomics/requirements.txt -r meta-analysis/requirements.txt -r diffusion-mri/requirements.txt -r longitudinal-network/requirements.txt -r network-neuroscience/requirements.txt -r advanced-diffusion/requirements.txt -r graph-machine-learning/requirements.txt -r connectome-prediction/requirements.txt -r public-benchmark/requirements.txt notebook nbconvert ipykernel
+python -m pip install -r requirements.txt
 ```
+
+## One-command runner
+
+From the root, use `python run_portfolio.py --tests-only` for all ten local modules, or `python run_portfolio.py --project longitudinal-network` for tests and outputs of one module. No external downloads occur unless `--public` is explicitly enabled. The runner records command exit codes in outputs/portfolio_run.json. See [verification scope](VERIFICATION.md) for which checks were previously executed.
 
 ## Reproduce the synthetic examples
 
