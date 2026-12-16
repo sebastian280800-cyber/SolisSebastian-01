@@ -1,0 +1,6 @@
+cache/
+outputs/
+.venv/
+__pycache__/
+*.nii
+*.nii.gz
