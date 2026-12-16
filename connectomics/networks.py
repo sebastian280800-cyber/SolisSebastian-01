@@ -34,7 +34,7 @@ def compare_networks(first, second, sources=(0,)):
     rho = None
     if shared.sum() >= 2 and np.ptp(x[shared]) > 0 and np.ptp(y[shared]) > 0:
         rho = float(spearmanr(x[shared], y[shared]).statistic)
-    da, db = []
+    da, db = [], []
     for w in (a, b):
         positive = w[w > 0]
         scaled = w / np.median(positive) if positive.size else w
