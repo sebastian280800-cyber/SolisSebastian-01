@@ -2,8 +2,8 @@
 
 ## Verified runs
 
-- [Core suite, run 18](https://github.com/sebastian280800-cyber/sebastian280800-cyber/actions/runs/49728447870): successful on Python 3.10 and 3.12. Covers 77 unit tests across nine modules, CLI examples, figures and seven executed notebooks.
-- [Public MRI benchmark, run 1](https://github.com/sebastian280800-cyber/sebastian280800-cyber/actions/runs/49728432437): successful on Python 3.12, including synthetic tests, retrieval and integrity verification of OpenNeuro ds000114 v1.0.2 T1w images, QC/resampling computation and upload of JSON summary. Raw images were excluded from the artifact. Metrics were not independently reviewed in this audit.
+- [Core suite, run 18](https://github.com/sebastian280800-cyber/SolisSebastian-01/actions/runs/49728447870): successful on Python 3.10 and 3.12. Covers 77 unit tests across nine modules, CLI examples, figures and seven executed notebooks.
+- [Public MRI benchmark, run 1](https://github.com/sebastian280800-cyber/SolisSebastian-01/actions/runs/49728432437): successful on Python 3.12, including synthetic tests, retrieval and integrity verification of OpenNeuro ds000114 v1.0.2 T1w images, QC/resampling computation and upload of JSON summary. Raw images were excluded from the artifact. Metrics were not independently reviewed in this audit.
 - Numerical PDE module and three separate companion repositories: READMEs inspected; previous examples documented; not included in the above 77 tests. New local runner includes the PDE module, but its execution is not part of run 18.
 
 ## Project index
