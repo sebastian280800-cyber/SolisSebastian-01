@@ -12,6 +12,13 @@ This profile highlights compact technical projects designed to make analytical m
 
 ## Featured projects
 
+### [Advanced Diffusion MRI: Crossing Fibers & Probabilistic Tracking](./advanced-diffusion)
+Known-response constrained spherical deconvolution in DIPY, a synthetic orthogonal crossing-fiber phantom, comparison with DTI, custom seeded FOD-amplitude sampling, tractogram export and endpoint-connectivity QC. AI-assisted educational implementation, not clinical tractography or iFOD2.
+
+**Methods:** CSD · spherical harmonics · FOD peaks · stochastic tracking · NiBabel
+
+[Interactive notebook](./advanced-diffusion/walkthrough.ipynb) · [Implementation](./advanced-diffusion/crossing.py)
+
 ### [Advanced Network Neuroscience](./network-neuroscience)
 Synthetic weighted network centrality, virtual lesion perturbation, spectral graph heat diffusion, logistic reaction–diffusion and spatially stratified weight randomization. Includes analytic known-answer tests and reproducible scientific figures. AI-assisted educational models, not clinical predictions.
 
