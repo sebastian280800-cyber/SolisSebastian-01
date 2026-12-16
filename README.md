@@ -6,7 +6,11 @@ This profile highlights compact technical projects designed to make analytical m
 
 ## Start here
 
-[Quick start and reproduction guide](./docs/QUICKSTART.md) · [Technical interview walkthrough](./docs/INTERVIEW_PREP.md) · [Research-code release checklist](./docs/RESEARCH_RELEASE_CHECKLIST.md)
+**Verification:** [77 core unit tests passed on Python 3.10 and 3.12](https://github.com/sebastian280800-cyber/sebastian280800-cyber/actions/runs/49728447870); [version-verified public MRI benchmark passed](https://github.com/sebastian280800-cyber/sebastian280800-cyber/actions/runs/49728432437). [Scope and project index](./docs/VERIFICATION.md).
+
+For a single local entry point, install `python -m pip install -r requirements.txt` and run `python run_portfolio.py --tests-only` or select an individual project using `--project`. Public data download requires explicit `--public`.
+
+[Quick start and reproduction guide](./docs/QUICKSTART.md) · [Technical interview walkthrough](./docs/INTERVIEW_PREP.md) · [Research-code release checklist](./docs/RESEARCH_RELEASE_CHECKLIST.md) · [Original-code intake](./docs/ORIGINAL_CODE_INTAKE.md)
 
 [Automated software checks and synthetic output artifacts](https://github.com/sebastian280800-cyber/sebastian280800-cyber/actions)
 
