@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+outputs/
+cache/
+*.executed.ipynb
+*.nii
+*.nii.gz
+*.tck
+*.trk
+.env
+private_review_manifest*.json
