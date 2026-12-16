@@ -12,6 +12,13 @@ This profile highlights compact technical projects designed to make analytical m
 
 ## Featured projects
 
+### [Connectome-Based Predictive Modeling: Survival Analysis](./connectome-prediction)
+Synthetic multimodal survival benchmark with ridge Cox regression, nested cross-validation, training-only preprocessing, censor-aware Brier scoring, calibration and paired comparisons of incremental predictive performance. AI-assisted educational implementation, not a clinically validated model.
+
+**Methods:** Cox PH · Breslow baseline hazard · nested validation · IPCW · calibration · network biomarkers
+
+[Interactive notebook](./connectome-prediction/walkthrough.ipynb) · [Implementation](./connectome-prediction/survival.py)
+
 ### [Graph Machine Learning: Synthetic Connectomes](./graph-machine-learning)
 Two-layer NumPy graph convolutional network with explicit backpropagation, subject-disjoint splits, conventional logistic baselines, node embeddings, graph classification and held-out edge prediction with masked-graph message passing. AI-assisted educational benchmark, not clinical prediction.
 
