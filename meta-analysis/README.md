@@ -22,7 +22,12 @@ python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python meta.py
+python visualize.py
 python -m unittest -v
 ```
 
 Output: outputs/meta.json. Six known-answer or validation tests are supplied. No unpublished data or real study results are included.
+
+## Figures and notebook
+
+`python visualize.py` generates a logarithmic-axis forest plot in PNG and SVG. To explore individual estimates, pooled results and sensitivity exercises, install `notebook` and open [walkthrough.ipynb](walkthrough.ipynb) with `python -m notebook walkthrough.ipynb` from this directory.
