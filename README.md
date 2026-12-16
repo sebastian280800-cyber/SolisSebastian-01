@@ -6,6 +6,11 @@ This profile highlights compact technical projects designed to make analytical m
 
 ## Featured projects
 
+### [Structural Connectomics: Spatial Graphs and Lesion Overlap](./connectomics)
+Two executable synthetic-data demonstrations of geometry-matched weighted network distance and lesion–streamline intersection, with explicit assumptions, command-line outputs, and known-answer tests. AI-assisted educational code, not the original unpublished research pipeline.
+
+**Methods:** Python · graph theory · Dijkstra shortest paths · Euclidean matching · streamline geometry · unit testing
+
 ### [Numerical PDE Benchmarks](./scientific-computing)
 AI-assisted educational examples of finite-difference heat diffusion and linear finite-element Poisson modeling, with analytic solutions, sparse solvers, grid convergence, and unit tests.
 
