@@ -23,10 +23,15 @@ python -m pip install -r requirements.txt
 python demo.py
 python networks.py
 python spatial.py
+python visualize.py
 python -m unittest discover -v
 ```
 
 Outputs: outputs/demo.json, outputs/networks.json, outputs/spatial.json.
+
+## Figures and interactive notebook
+
+Run `python visualize.py` to generate four figures in PNG (300 dpi) and SVG formats in `outputs/figures/`. The figures report synthetic geometry-matched distances, spatial sensitivity, dose thresholds, and network perturbation. For an interactive walkthrough, install Jupyter with `python -m pip install notebook` and run `python -m notebook walkthrough.ipynb` from this directory. The notebook includes exercises and explicit interpretation limits.
 
 ## Interpretation and limitations
 
