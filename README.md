@@ -7,9 +7,16 @@ This profile highlights compact technical projects designed to make analytical m
 ## Featured projects
 
 ### [Structural Connectomics: Spatial Graphs and Lesion Overlap](./connectomics)
-Two executable synthetic-data demonstrations of geometry-matched weighted network distance and lesion–streamline intersection, with explicit assumptions, command-line outputs, and known-answer tests. AI-assisted educational code, not the original unpublished research pipeline.
+Seven executable synthetic-data demonstrations covering geometry-conditioned graph distances, lesion–streamline intersection, alternate network reconstruction comparison, resection perturbation, longitudinal lesion evolution, spatial dose escape and physical-grid QC. AI-assisted educational code, not the original unpublished research pipelines.
+
+[Methods, commands and limitations](./connectomics/EXTENSIONS.md)
 
 **Methods:** Python · graph theory · Dijkstra shortest paths · Euclidean matching · streamline geometry · unit testing
+
+### [Biomedical Meta-Analysis Toolkit](./meta-analysis)
+Synthetic independent-study risk-ratio meta-analysis with REML, Wald / modified Hartung–Knapp inference, continuity corrections and approximate prediction intervals. AI-assisted educational implementation.
+
+**Methods:** Python · NumPy · SciPy · random-effects modeling · unit tests
 
 ### [Numerical PDE Benchmarks](./scientific-computing)
 AI-assisted educational examples of finite-difference heat diffusion and linear finite-element Poisson modeling, with analytic solutions, sparse solvers, grid convergence, and unit tests.
