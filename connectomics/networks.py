@@ -24,6 +24,7 @@ def validate_matrix(matrix):
 
 def compare_networks(first, second, sources=(0,)):
     """Compare aligned matrices in shared node order; normalize positive weights by median."""
+    sources = tuple(sources)
     a, b = validate_matrix(first), validate_matrix(second)
     if a.shape != b.shape:
         raise ValueError("matrix shape mismatch")
