@@ -30,7 +30,7 @@ Reorientation to canonical RAS voxel axes, shape, voxel spacing, finite-value va
 
 ## Release status
 
-Public metadata was inspected and its CC0 license confirmed. The image retrieval and real-image execution must be confirmed from the separate Public MRI benchmark workflow before interpreting public-data results. No real-image measurements are claimed merely from publishing the code.
+Public metadata and CC0 license were confirmed. [Workflow run 1](https://github.com/sebastian280800-cyber/sebastian280800-cyber/actions/runs/49728432437) completed successfully, including image retrieval, pinned-checksum verification, computation and upload of the JSON summary. The summary artifact is available from the run while retained; its numerical values were not separately inspected in the portfolio audit. This does not establish clinical validity or test–retest reliability.
 
 ## Candidate extensions (not analyzed)
 
