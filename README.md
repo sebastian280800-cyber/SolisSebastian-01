@@ -2,7 +2,7 @@
 
 My research interests include **scientific computing, quantitative modeling, reproducible analysis, neuroimaging, and applied machine learning**.
 
-This profile highlights compact technical projects designed to make analytical methods transparent, reproducible, and easy to audit. The featured portfolio projects use **synthetic data only** and are presented as technical demonstrations rather than clinical validation studies.
+This profile highlights compact technical projects designed to make analytical methods transparent, reproducible, and easy to audit. The featured portfolio projects use synthetic data, except for the explicitly identified public-data benchmark, and are presented as technical demonstrations rather than clinical validation studies.
 
 ## Start here
 
@@ -11,6 +11,13 @@ This profile highlights compact technical projects designed to make analytical m
 [Automated software checks and synthetic output artifacts](https://github.com/sebastian280800-cyber/sebastian280800-cyber/actions)
 
 ## Featured projects
+
+### [Public Neuroimaging Benchmark](./public-benchmark)
+Version-checked OpenNeuro ds000114 anatomical MRI quality-control and resampling benchmark, with checksum verification, provenance manifests and separate synthetic tests. Public-image execution is independently verified through its workflow; no clinical or test–retest reliability inference.
+
+**Methods:** NIfTI · CC0 data provenance · git-annex integrity · canonical orientation · resampling QC
+
+[Public MRI benchmark workflow](https://github.com/sebastian280800-cyber/sebastian280800-cyber/actions/workflows/public-mri-benchmark.yml)
 
 ### [Connectome-Based Predictive Modeling: Survival Analysis](./connectome-prediction)
 Synthetic multimodal survival benchmark with ridge Cox regression, nested cross-validation, training-only preprocessing, censor-aware Brier scoring, calibration and paired comparisons of incremental predictive performance. AI-assisted educational implementation, not a clinically validated model.
@@ -102,4 +109,4 @@ I am expanding my technical work at the intersection of **clinical research, qua
 
 ## Portfolio note
 
-The highlighted repositories are intentionally built with synthetic data so that the complete workflows can be shared publicly without exposing protected health information, confidential datasets, or unpublished patient-level research data.
+The educational examples use synthetic data. The explicitly labeled public benchmark retrieves version-verified public images without committing raw files. No confidential or unpublished patient-level research data are included.
