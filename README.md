@@ -9,7 +9,7 @@ This profile highlights compact technical projects designed to make analytical m
 ### [Structural Connectomics: Spatial Graphs and Lesion Overlap](./connectomics)
 Seven executable synthetic-data demonstrations covering geometry-conditioned graph distances, lesion–streamline intersection, alternate network reconstruction comparison, resection perturbation, longitudinal lesion evolution, spatial dose escape and physical-grid QC. AI-assisted educational code, not the original unpublished research pipelines.
 
-[Methods, commands and limitations](./connectomics/EXTENSIONS.md)
+[Methods, commands and limitations](./connectomics/EXTENSIONS.md) · [Interactive notebook](./connectomics/walkthrough.ipynb) · [Figure generator](./connectomics/visualize.py)
 
 **Methods:** Python · graph theory · Dijkstra shortest paths · Euclidean matching · streamline geometry · unit testing
 
@@ -17,6 +17,8 @@ Seven executable synthetic-data demonstrations covering geometry-conditioned gra
 Synthetic independent-study risk-ratio meta-analysis with REML, Wald / modified Hartung–Knapp inference, continuity corrections and approximate prediction intervals. AI-assisted educational implementation.
 
 **Methods:** Python · NumPy · SciPy · random-effects modeling · unit tests
+
+[Interactive notebook](./meta-analysis/walkthrough.ipynb) · [Forest plot generator](./meta-analysis/visualize.py)
 
 ### [Numerical PDE Benchmarks](./scientific-computing)
 AI-assisted educational examples of finite-difference heat diffusion and linear finite-element Poisson modeling, with analytic solutions, sparse solvers, grid convergence, and unit tests.
