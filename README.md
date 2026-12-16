@@ -4,6 +4,12 @@ My research interests include **scientific computing, quantitative modeling, rep
 
 This profile highlights compact technical projects designed to make analytical methods transparent, reproducible, and easy to audit. The featured portfolio projects use **synthetic data only** and are presented as technical demonstrations rather than clinical validation studies.
 
+## Start here
+
+[Quick start and reproduction guide](./docs/QUICKSTART.md) · [Technical interview walkthrough](./docs/INTERVIEW_PREP.md) · [Research-code release checklist](./docs/RESEARCH_RELEASE_CHECKLIST.md)
+
+[Automated software checks and synthetic output artifacts](https://github.com/sebastian280800-cyber/sebastian280800-cyber/actions)
+
 ## Featured projects
 
 ### [Longitudinal Imaging-to-Network Analysis](./longitudinal-network)
