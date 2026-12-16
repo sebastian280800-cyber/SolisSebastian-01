@@ -23,16 +23,20 @@ Question: how can a spatial lesion intersect connections in a reconstructed netw
 - Aggregate intersected and total streamline weights by undirected edge.
 - Report weighted intersection fractions. A fraction is geometric overlap, not proof of biological disconnection or functional impairment.
 
+## Extended projects
+
+See [the extended suite](EXTENSIONS.md) for five additional demonstrations: alternate network reconstruction comparison, resection perturbation, longitudinal lesion evolution, spatial dose escape, and imaging grid quality control. It includes NumPy/SciPy dependencies and separate tests.
+
 ## Run locally
 
-Python 3.10+; no third-party dependencies.
+Python 3.10+; no third-party dependencies for the two original demonstrations. The extended suite requires NumPy and SciPy.
 
 From the root of this repository:
 
 ```bash
 cd connectomics
 python3 demo.py --output outputs/demo.json
-python3 -m unittest -v
+python3 -m unittest -v test_demo
 ```
 
 Inspect the JSON output for per-target controls, expected and observed graph costs, and edge-level overlap fractions. Try changing the shortcut weight, tolerance, or sphere radius in synthetic_example() and rerun.
