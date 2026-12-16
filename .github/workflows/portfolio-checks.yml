@@ -11,6 +11,10 @@ on:
       - 'graph-machine-learning/**'
       - 'connectome-prediction/**'
       - 'public-benchmark/**'
+      - 'scientific-computing/**'
+      - 'run_portfolio.py'
+      - 'tools/**'
+      - 'requirements.txt'
       - '.github/workflows/portfolio-checks.yml'
   workflow_dispatch:
 permissions:
@@ -91,6 +95,11 @@ jobs:
         run: |
           python -m unittest discover -v
           python benchmark.py
+      - name: Consolidated entry point and numerical benchmarks
+        run: |
+          python -m pip install -r scientific-computing/requirements.txt
+          python run_portfolio.py --project scientific-computing
+          python tools/inventory_original.py --help
       - name: Upload reproducible outputs
         uses: actions/upload-artifact@v4
         with:
@@ -105,6 +114,7 @@ jobs:
             graph-machine-learning/outputs/
             connectome-prediction/outputs/
             public-benchmark/outputs/benchmark.json
+            outputs/portfolio_run.json
             connectome-prediction/walkthrough.executed.ipynb
             graph-machine-learning/walkthrough.executed.ipynb
             advanced-diffusion/walkthrough.executed.ipynb
