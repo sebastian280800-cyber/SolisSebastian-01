@@ -5,6 +5,7 @@ on:
       - 'connectomics/**'
       - 'meta-analysis/**'
       - 'diffusion-mri/**'
+      - 'longitudinal-network/**'
       - '.github/workflows/portfolio-checks.yml'
   workflow_dispatch:
 permissions:
@@ -22,7 +23,7 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - name: Install dependencies
-        run: python -m pip install -r connectomics/requirements.txt -r meta-analysis/requirements.txt -r diffusion-mri/requirements.txt nbconvert ipykernel
+        run: python -m pip install -r connectomics/requirements.txt -r meta-analysis/requirements.txt -r diffusion-mri/requirements.txt -r longitudinal-network/requirements.txt nbconvert ipykernel
       - name: Connectomics tests and demonstrations
         working-directory: connectomics
         run: |
@@ -47,6 +48,11 @@ jobs:
           python visualize.py
           python topology.py
           jupyter nbconvert --to notebook --execute walkthrough.ipynb --output walkthrough.executed.ipynb
+      - name: Longitudinal imaging-to-network checks
+        working-directory: longitudinal-network
+        run: |
+          python -m unittest discover -v
+          python pipeline.py
       - name: Upload reproducible outputs
         uses: actions/upload-artifact@v4
         with:
@@ -55,6 +61,7 @@ jobs:
             connectomics/outputs/
             meta-analysis/outputs/
             diffusion-mri/outputs/
+            longitudinal-network/outputs/
             diffusion-mri/walkthrough.executed.ipynb
             connectomics/walkthrough.executed.ipynb
             meta-analysis/walkthrough.executed.ipynb
