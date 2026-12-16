@@ -10,6 +10,7 @@ on:
       - 'advanced-diffusion/**'
       - 'graph-machine-learning/**'
       - 'connectome-prediction/**'
+      - 'public-benchmark/**'
       - '.github/workflows/portfolio-checks.yml'
   workflow_dispatch:
 permissions:
@@ -27,7 +28,7 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - name: Install dependencies
-        run: python -m pip install -r connectomics/requirements.txt -r meta-analysis/requirements.txt -r diffusion-mri/requirements.txt -r longitudinal-network/requirements.txt -r network-neuroscience/requirements.txt -r advanced-diffusion/requirements.txt -r graph-machine-learning/requirements.txt -r connectome-prediction/requirements.txt nbconvert ipykernel
+        run: python -m pip install -r connectomics/requirements.txt -r meta-analysis/requirements.txt -r diffusion-mri/requirements.txt -r longitudinal-network/requirements.txt -r network-neuroscience/requirements.txt -r advanced-diffusion/requirements.txt -r graph-machine-learning/requirements.txt -r connectome-prediction/requirements.txt -r public-benchmark/requirements.txt nbconvert ipykernel
       - name: Connectomics tests and demonstrations
         working-directory: connectomics
         run: |
@@ -85,6 +86,11 @@ jobs:
           python survival.py
           python visualize.py
           jupyter nbconvert --to notebook --execute walkthrough.ipynb --output walkthrough.executed.ipynb
+      - name: Public MRI benchmark synthetic checks
+        working-directory: public-benchmark
+        run: |
+          python -m unittest discover -v
+          python benchmark.py
       - name: Upload reproducible outputs
         uses: actions/upload-artifact@v4
         with:
@@ -98,6 +104,7 @@ jobs:
             advanced-diffusion/outputs/
             graph-machine-learning/outputs/
             connectome-prediction/outputs/
+            public-benchmark/outputs/benchmark.json
             connectome-prediction/walkthrough.executed.ipynb
             graph-machine-learning/walkthrough.executed.ipynb
             advanced-diffusion/walkthrough.executed.ipynb
