@@ -12,6 +12,13 @@ This profile highlights compact technical projects designed to make analytical m
 
 ## Featured projects
 
+### [Advanced Network Neuroscience](./network-neuroscience)
+Synthetic weighted network centrality, virtual lesion perturbation, spectral graph heat diffusion, logistic reaction–diffusion and spatially stratified weight randomization. Includes analytic known-answer tests and reproducible scientific figures. AI-assisted educational models, not clinical predictions.
+
+**Methods:** graph Laplacian · spectral decomposition · reaction–diffusion · spatial null models
+
+[Interactive notebook](./network-neuroscience/walkthrough.ipynb) · [Model implementation](./network-neuroscience/models.py)
+
 ### [Longitudinal Imaging-to-Network Analysis](./longitudinal-network)
 Integrated synthetic workflow from longitudinal masks through regional occupancy fingerprints, weighted shortest paths and geometry-matched network cost contrasts. Includes distance-threshold sensitivity, explicit matching coverage and known-answer tests. Independently written with AI assistance; not the original unpublished research implementation.
 
