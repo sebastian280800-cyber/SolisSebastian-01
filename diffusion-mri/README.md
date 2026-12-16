@@ -25,9 +25,16 @@ python -m pip install -r requirements.txt
 python pipeline.py
 python -m unittest -v
 python visualize.py
+python topology.py
 ```
 
 Outputs: phantom NIfTI and gradient files, FA/MD NIfTI maps, tracks.tck, connectivity.csv, label_ids.csv, qc.json, figures in PNG and SVG.
+
+## Topological sensitivity and notebook
+
+`topology.py` evaluates a seeded fixed-support weight-shuffling null on a separate synthetic graph. It preserves binary adjacency and the weight distribution but not node strengths. It reports an upper-tail Monte Carlo p-value for global efficiency; it does not implement degree-preserving rewiring or spatially constrained randomization. The two-node phantom itself cannot support this null.
+
+Install `notebook` and launch `python -m notebook walkthrough.ipynb` in this directory for a guided exploration.
 
 ## External data (local only)
 
