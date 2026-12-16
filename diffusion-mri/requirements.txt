@@ -1,0 +1,5 @@
+numpy>=1.24,<3
+scipy>=1.10,<2
+nibabel>=5.2,<6
+dipy>=1.9,<2
+matplotlib>=3.7,<4
